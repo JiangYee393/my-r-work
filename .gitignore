@@ -1,0 +1,6 @@
+.RData
+.Rhistory
+renv/library
+renv/python
+renv/staging
+.Rproj.user
